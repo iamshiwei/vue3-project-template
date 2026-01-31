@@ -3,12 +3,8 @@ import { RouterView } from 'vue-router'
 </script>
 
 <template>
-  <div class="main">dadad</div>
+  <div class="main"></div>
   <RouterView />
 </template>
 
-<style scoped lang="scss">
-.main {
-  color: red;
-}
-</style>
+<style scoped lang="scss"></style>
