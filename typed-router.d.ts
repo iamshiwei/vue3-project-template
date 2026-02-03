@@ -30,11 +30,11 @@ declare module 'vue-router/auto-routes' {
       Record<never, never>,
       | never
     >,
-    '/[...all]': RouteRecordInfo<
-      '/[...all]',
-      '/:all(.*)',
-      { all: ParamValue<true> },
-      { all: ParamValue<false> },
+    '/[...path]': RouteRecordInfo<
+      '/[...path]',
+      '/:path(.*)',
+      { path: ParamValue<true> },
+      { path: ParamValue<false> },
       | never
     >,
     '/about': RouteRecordInfo<
@@ -63,9 +63,9 @@ declare module 'vue-router/auto-routes' {
       views:
         | never
     }
-    'src/pages/[...all].vue': {
+    'src/pages/[...path].vue': {
       routes:
-        | '/[...all]'
+        | '/[...path]'
       views:
         | never
     }
